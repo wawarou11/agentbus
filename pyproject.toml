@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentbus"
+version = "0.1.0"
+description = "文件式会话间信箱：多进程/多 AI 会话协作的最小通信层，无服务端、无依赖"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "小舵", email = "noreply@example.invalid" },
+    { name = "小九" },
+    { name = "小幺" },
+]
+keywords = ["multi-agent", "mailbox", "ipc", "file-based", "agent"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+
+# 发布前填真实地址
+# [project.urls]
+# Homepage = "https://github.com/<you>/agentbus"
+
+[project.scripts]
+agentbus = "agentbus.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
